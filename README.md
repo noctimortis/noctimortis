@@ -12,3 +12,15 @@
   𝙖𝙩𝙖
  </a>
 </p>
+<div align="center">
+
+<img src="https://i.ibb.co/G4RNkFhR/In-Shot-20261201-214643593-ezgif-com-remove-background.gif" width="150" style="vertical-align: middle;">
+
+<span>
+
+$\color{#E2EEE0}{\textsf{𝚂𝚙𝚒𝚍𝚎𝚛 𝚊𝚗𝚍 𝚝𝚑𝚎 𝙵𝚕𝚢}}$ <br>
+<i>$\color{#5C4C70}{\textsf{𝙻𝚘𝚗𝚍𝚘𝚗 𝙰𝚏𝚝𝚎𝚛 𝙼𝚒𝚍𝚗𝚒𝚐𝚑𝚝}}$</i>
+
+</span>
+
+</div>
