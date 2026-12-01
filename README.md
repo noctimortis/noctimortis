@@ -4,6 +4,12 @@
 </p>
 <br>
 <p align="center">
+<img
+  src="https://img.shields.io/badge/hunts-493-813740?style=flat&labelColor=E2EEE0&color=5C4C70"
+  alt="Accounts followed"
+/>
+</p>
+<p align="center">
  <a href="https://github.com/lilsweeterlilbitter">
  𝙢𝙖𝙞𝙣
  </a>
