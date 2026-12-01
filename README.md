@@ -7,7 +7,7 @@
  <a href="https://github.com/lilsweeterlilbitter">
  𝙢𝙖𝙞𝙣
  </a>
-ㅤㅤ ♡ㅤㅤㅤ
+ㅤㅤ <img src="https://pixelsafari.neocities.org/favicon/horror/coffin3.gif" width="50">ㅤㅤㅤ
  <a href="https://lilsweeterlilbitter.atabook.org/">
   𝙖𝙩𝙖
  </a>
