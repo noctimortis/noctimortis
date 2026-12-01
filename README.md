@@ -2,7 +2,6 @@
 <p align="center">
 <img src="https://i.ibb.co/RptN4Lzf/Untitled107-20261201212203.png" width="200">
 </p>
-<br>
 <p align="center">
 <img
   src="https://img.shields.io/badge/hunts-493-813740?style=flat&labelColor=E2EEE0&color=5C4C70"
