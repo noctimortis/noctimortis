@@ -4,7 +4,7 @@
 </p>
 <p align="center">
 <img
-  src="https://img.shields.io/badge/hunts-493-813740?style=flat&labelColor=E2EEE0&color=5C4C70"
+  src="https://img.shields.io/badge/hunts-501-813740?style=flat&labelColor=E2EEE0&color=5C4C70"
   alt="Accounts followed"
 />
 </p>
